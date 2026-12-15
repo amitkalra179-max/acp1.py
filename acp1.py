@@ -1,0 +1,7 @@
+print("first, I wake up at 6:50am")
+print("after that, I brush my teeth from about 6:55-7:00")
+print("after that, I take a shower and get ready from 7:00-7:25")
+print("then I eat breakfast from 7:30-8:00")
+print("after breakfast, I go to school, it takes 10-15 minutes, so the journey normally goes from 8:15-8:27")
+print("then I play in the school courtyard or ovals for some time (depending on how long I have)")
+print("then, I go to my classroom and the bell rings for school")
